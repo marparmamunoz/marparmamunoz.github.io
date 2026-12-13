@@ -1,0 +1,117 @@
+body {
+    margin: 0;
+    padding: 1rem;
+    background: #000;
+    color: whitesmoke;
+    font-family: "David Libre", serif;
+}
+
+.boton-volver {
+    position: fixed;
+    top: 0.75rem;
+    left: 0.75rem;
+    z-index: 1000;
+    margin: 0;
+}
+
+.page-title {
+    text-align: center;
+}
+
+.intro {
+    text-align: center;
+}
+
+.project {
+    border-top: 1px solid whitesmoke;
+    border-bottom: 1px solid whitesmoke;
+    padding: 0.5rem 0;
+}
+
+.project-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 1rem;
+}
+
+.responsive {
+    display: block;
+    max-width: 100%;
+    max-height: calc(100vh - 10rem);
+    max-height: calc(100svh - 10rem);
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.large-responsive {
+    max-height: calc(100vh - 4rem);
+    max-height: calc(100svh - 4rem);
+}
+
+.project-details summary {
+    cursor: pointer;
+}
+
+.project-details h1 {
+    margin-top: 0;
+}
+
+.project-details p {
+    margin-top: 0.75rem;
+}
+
+.detail-image {
+    margin-top: 1rem;
+}
+
+.idiomas {
+    position: fixed;
+    top: 0.5rem;
+    right: 0.5rem;
+    z-index: 1000;
+    margin: 0;
+    font-size: 0.85rem;
+}
+
+a:link {
+    color: cadetblue;
+    text-decoration: none;
+}
+
+a:visited {
+    color: rgb(95, 104, 160);
+    text-decoration: none;
+}
+
+a:hover {
+    color: brown;
+    text-decoration: underline;
+}
+
+summary:hover {
+    color: brown;
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding-top: 2.5rem;
+    }
+
+    .large-responsive {
+        max-height: calc(100vh - 6rem);
+        max-height: calc(100svh - 6rem);
+    }
+
+    .boton-volver {
+        top: 0.5rem;
+        left: 0.5rem;
+        font-size: 0.85rem;
+    }
+
+    .project-layout {
+        grid-template-columns: 1fr;
+    }
+}

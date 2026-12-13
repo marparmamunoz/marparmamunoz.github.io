@@ -13,7 +13,6 @@ body {
 }
 
 details, summary {
-    display: inline;
     vertical-align: super;
     font-size: 0.75rem;
     padding: 0 0.25rem;
@@ -51,3 +50,4 @@ a:hover {
             margin: 0;
             font-size: 0.85rem;
         }
+
